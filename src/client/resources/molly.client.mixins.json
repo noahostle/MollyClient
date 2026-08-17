@@ -1,0 +1,45 @@
+{
+	"required": true,
+	"package": "com.molly.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AntiFall",
+		"AntiHunger",
+		"AntiKnockback",
+		"ArrowDamage",
+		"Blink",
+		"ChatHook",
+		"ClientConnectionInvoker",
+		"Criticals",
+		"Esp",
+		"Flight",
+		"FastBreak",
+		"FastBreakPickThrough",
+		"FastBreakVisual",
+		"Freecam",
+		"FreecamInput",
+		"FreecamLook",
+		"FullBright",
+		"HighJump",
+		"InvWalkCreative",
+		"InvWalkKeys",
+		"MaceDamage",
+		"Reach",
+		"ReachActions",
+		"ReachPackets",
+		"RemoteView",
+		"RemoteViewRender",
+		"Scaffold",
+		"Speed",
+		"TitleChange",
+		"TitleScreen",
+		"Trajectories",
+		"Xray"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
